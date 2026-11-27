@@ -12,7 +12,7 @@ Built by Sooner Tech Solutions, https://soonertechsolutions.com
 
 ![Lead Score card on a fictional sample lead](docs/screenshots/scoring-lead.png)
 
-*The Lead Score card on Casey Scoring Sample 51 (fictional sample data): score 92, grade A, reason chips, and next best action. This capture shows a rules fallback explanation. Running the Explain Lead Score agent action on the same lead now writes a Models API explanation, so a later recapture would show "Written by: Models API".*
+*The Lead Score card on Casey Scoring Sample 51 (fictional sample data): score 92, grade A, reason chips, and next best action. The explanation was written live by the Salesforce Models API ("Written by: Models API").*
 
 ## Why this design
 
@@ -158,7 +158,7 @@ scripts/                 deploy.sh and sample data scripts
 All screenshots show fictional sample data from the demo org.
 
 - [Dashboard](docs/screenshots/scoring-dashboard.png): scored open leads, grade mix, histogram, average score by source, and hottest leads.
-- [Lead record](docs/screenshots/scoring-lead.png): the Lead Score card on Casey Scoring Sample 51. The explanation in this capture is labeled rules fallback.
+- [Lead record](docs/screenshots/scoring-lead.png): the Lead Score card on Casey Scoring Sample 51. The explanation in this capture was written by the Models API.
 
 ## More Sooner Tech Salesforce demos
 
