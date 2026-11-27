@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Drafts a first email or text for a lead, grounded on its score factors. Saves the draft on the lead and never sends it.</description>
+    <invocationTarget>DraftFirstTouchMessageAction</invocationTarget>
+    <invocationTargetType>apex</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <masterLabel>Draft First Touch Message</masterLabel>
+</GenAiFunction>

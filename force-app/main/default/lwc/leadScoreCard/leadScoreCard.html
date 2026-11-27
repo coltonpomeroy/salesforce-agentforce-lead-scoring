@@ -1,0 +1,62 @@
+<template>
+    <lightning-card title="Lead Score" icon-name="standard:lead_insights">
+        <lightning-button-icon slot="actions" icon-name="utility:refresh" alternative-text="Rescore" onclick={handleRescore}></lightning-button-icon>
+        <div class="slds-p-horizontal_medium">
+            <template lwc:if={error}>
+                <div class="slds-text-color_error slds-m-bottom_small">{error}</div>
+            </template>
+            <template lwc:if={card}>
+                <div class="top">
+                    <div class="ring" style={ringStyle}>
+                        <div class="ring_inner">
+                            <div class="ring_score">{score}</div>
+                            <div class="ring_of">of 100</div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class={gradeClass}>Grade {grade}</div>
+                        <div class="nba_label">Next best action</div>
+                        <div class="nba">{nextBestAction}</div>
+                    </div>
+                </div>
+
+                <div class="section_label">Why</div>
+                <template lwc:if={hasReasons}>
+                    <div class="chips">
+                        <template for:each={reasons} for:item="r">
+                            <span key={r.key} class={r.cls}>{r.text}</span>
+                        </template>
+                    </div>
+                </template>
+                <template lwc:else>
+                    <p class="muted">No scoring signals yet.</p>
+                </template>
+
+                <div class="buttons">
+                    <lightning-button label="Explain" icon-name="utility:sparkles" onclick={handleExplain} disabled={busy}></lightning-button>
+                    <lightning-button label="Draft email" icon-name="utility:email" onclick={handleDraftEmail} disabled={busy}></lightning-button>
+                    <lightning-button label="Draft text" icon-name="utility:sms" onclick={handleDraftSms} disabled={busy}></lightning-button>
+                </div>
+                <template lwc:if={busy}>
+                    <lightning-spinner alternative-text="Working" size="small"></lightning-spinner>
+                </template>
+
+                <template lwc:if={aiText}>
+                    <div class="ai">
+                        <div class="section_label">{aiLabel}</div>
+                        <template lwc:if={aiSubject}>
+                            <div class="ai_subject">Subject: {aiSubject}</div>
+                        </template>
+                        <p class="ai_text">{aiText}</p>
+                        <div class="muted">{sourceText}</div>
+                        <template lwc:if={aiNote}>
+                            <div class="muted">{aiNote}</div>
+                        </template>
+                    </div>
+                </template>
+                <div class="muted slds-m-top_small">{aiModeText}. Scores are rule based and explainable. AI only explains and drafts.</div>
+            </template>
+        </div>
+        <div slot="footer" class="footer">Built by <a href="https://soonertechsolutions.com" target="_blank" rel="noopener">Sooner Tech Solutions</a></div>
+    </lightning-card>
+</template>

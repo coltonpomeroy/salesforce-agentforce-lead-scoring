@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <activeVersionIdentifier>LeadFirstTouchDraftV1_1</activeVersionIdentifier>
+    <description>Drafts a short, grounded first touch email for a scored real estate lead. Built by Sooner Tech Solutions.</description>
+    <developerName>Lead_First_Touch_Draft</developerName>
+    <masterLabel>Lead First Touch Draft</masterLabel>
+    <templateVersions>
+        <content>You are an assistant for a real estate agent. Write a short, friendly first touch email to {!$Input:Lead.FirstName} {!$Input:Lead.LastName}.
+Use only these facts and do not invent listings, prices, dates, or promises:
+Lead source: {!$Input:Lead.Lead_Channel__c}
+Intent: {!$Input:Lead.Lead_Intent__c}
+Buying timeline: {!$Input:Lead.Buying_Timeline__c}
+Budget: {!$Input:Lead.Budget__c}
+Pre-approved: {!$Input:Lead.Pre_Approved__c}
+Showing requested: {!$Input:Lead.Showing_Requested__c}
+Lead score: {!$Input:Lead.Lead_Score__c} (grade {!$Input:Lead.Lead_Grade__c})
+Top reasons: {!$Input:Lead.Top_Reasons__c}
+Next best action: {!$Input:Lead.Next_Best_Action__c}
+Write the first line as "Subject: " followed by a subject, then a blank line, then the body. Keep the body under 120 words, end with one clear question, and sign it as [Agent Name]. Do not use em dashes or en dashes.</content>
+        <inputs>
+            <apiName>Lead</apiName>
+            <definition>SOBJECT://Lead</definition>
+            <referenceName>Input:Lead</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>LeadFirstTouchDraftV1_1</versionIdentifier>
+    </templateVersions>
+    <type>einstein_gpt__flex</type>
+    <visibility>Global</visibility>
+</GenAiPromptTemplate>

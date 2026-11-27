@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#3B2A8F</headerColor>
+        <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
+    </brand>
+    <description>AI Lead Scoring with Agentforce actions by Sooner Tech Solutions.</description>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <label>Lead Scoring</label>
+    <navType>Standard</navType>
+    <tabs>Lead_Score_Dashboard</tabs>
+    <tabs>standard-Lead</tabs>
+    <uiType>Lightning</uiType>
+</CustomApplication>

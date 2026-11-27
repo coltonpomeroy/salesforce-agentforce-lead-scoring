@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Min_Value__c</fullName>
+    <label>Min Value</label>
+    <description>Lower bound for Between (inclusive). Blank means no lower bound.</description>
+    <precision>18</precision>
+    <scale>2</scale>
+    <required>false</required>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <type>Number</type>
+</CustomField>

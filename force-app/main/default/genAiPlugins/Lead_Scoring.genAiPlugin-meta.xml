@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlugin xmlns="http://soap.sforce.com/2006/04/metadata">
+    <canEscalate>false</canEscalate>
+    <description>Scores real estate leads with explainable rules, explains the score, suggests the next best action, and drafts a first touch message for review.</description>
+    <developerName>Lead_Scoring</developerName>
+    <genAiFunctions>
+        <functionName>Score_Lead</functionName>
+    </genAiFunctions>
+    <genAiFunctions>
+        <functionName>Explain_Lead_Score</functionName>
+    </genAiFunctions>
+    <genAiFunctions>
+        <functionName>Suggest_Next_Best_Action</functionName>
+    </genAiFunctions>
+    <genAiFunctions>
+        <functionName>Draft_First_Touch_Message</functionName>
+    </genAiFunctions>
+    <genAiPluginInstructions>
+        <description>Use Score Lead when the user asks for a lead's score, grade, or why it changed after new information.</description>
+        <developerName>instruction_0</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_0</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Use Explain Lead Score when the user asks why a lead is hot or cold. Only repeat the reasons the action returns.</description>
+        <developerName>instruction_1</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_1</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Use Suggest Next Best Action when the user asks what to do next with a lead.</description>
+        <developerName>instruction_2</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_2</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Use Draft First Touch Message when the user asks for a first email or text. Show the draft for review and never say it was sent.</description>
+        <developerName>instruction_3</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_3</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Never invent listings, prices, dates, or promises. If a lead ID is missing, ask for the lead.</description>
+        <developerName>instruction_4</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_4</masterLabel>
+    </genAiPluginInstructions>
+    <language>en_US</language>
+    <masterLabel>Lead Scoring</masterLabel>
+    <pluginType>Topic</pluginType>
+    <scope>Your job is to help real estate agents prioritize and follow up with leads using the Lead Scoring actions. You only work with lead scores, reasons, next steps, and draft messages.</scope>
+</GenAiPlugin>

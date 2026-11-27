@@ -1,0 +1,108 @@
+.top {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+.ring {
+    width: 5.5rem;
+    height: 5.5rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.ring_inner {
+    width: 4.3rem;
+    height: 4.3rem;
+    border-radius: 50%;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.ring_score {
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1;
+}
+.ring_of {
+    font-size: 0.65rem;
+    color: #5c5c5c;
+}
+.grade {
+    display: inline-block;
+    font-weight: 700;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    color: #fff;
+    margin-bottom: 0.35rem;
+}
+.grade_a {
+    background: #2e844a;
+}
+.grade_b {
+    background: #3b2a8f;
+}
+.grade_c {
+    background: #dd7a01;
+}
+.grade_d {
+    background: #747474;
+}
+.nba_label,
+.section_label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #5c5c5c;
+    margin-top: 0.25rem;
+}
+.nba {
+    font-weight: 600;
+}
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin: 0.35rem 0 0.75rem;
+}
+.chip {
+    font-size: 0.75rem;
+    border-radius: 999px;
+    padding: 0.15rem 0.55rem;
+}
+.chip_up {
+    background: #e3f3e8;
+    color: #1b5e33;
+}
+.chip_down {
+    background: #fde7e7;
+    color: #8c1c13;
+}
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+.ai {
+    margin-top: 0.75rem;
+    border-left: 3px solid #3b2a8f;
+    padding-left: 0.75rem;
+}
+.ai_subject {
+    font-weight: 600;
+}
+.ai_text {
+    white-space: pre-line;
+}
+.muted {
+    font-size: 0.75rem;
+    color: #5c5c5c;
+}
+.footer {
+    font-size: 0.75rem;
+    color: #5c5c5c;
+}

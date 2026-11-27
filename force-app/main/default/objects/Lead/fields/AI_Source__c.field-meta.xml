@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AI_Source__c</fullName>
+    <label>AI Source</label>
+    <description>Which provider wrote the latest AI text: Prompt Template, Models API, or Rules fallback.</description>
+    <length>80</length>
+    <required>false</required>
+    <type>Text</type>
+</CustomField>

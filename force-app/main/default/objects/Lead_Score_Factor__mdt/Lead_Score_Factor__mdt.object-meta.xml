@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>One scoring rule. Within a Factor group only the highest scoring match counts, so rules never double count.</description>
+    <label>Lead Score Factor</label>
+    <pluralLabel>Lead Score Factors</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

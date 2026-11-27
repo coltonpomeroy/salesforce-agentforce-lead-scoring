@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Default</label>
+    <protected>false</protected>
+    <values>
+        <field>Grade_A_Min__c</field>
+        <value xsi:type="xsd:double">75</value>
+    </values>
+    <values>
+        <field>Grade_B_Min__c</field>
+        <value xsi:type="xsd:double">55</value>
+    </values>
+    <values>
+        <field>Grade_C_Min__c</field>
+        <value xsi:type="xsd:double">35</value>
+    </values>
+    <values>
+        <field>AI_Mode__c</field>
+        <value xsi:type="xsd:string">Prompt Template</value>
+    </values>
+    <values>
+        <field>Model_Name__c</field>
+        <value xsi:type="xsd:string">sfdc_ai__DefaultGPT4OmniMini</value>
+    </values>
+    <values>
+        <field>Prompt_Template_Name__c</field>
+        <value xsi:type="xsd:string">Lead_First_Touch_Draft</value>
+    </values>
+</CustomMetadata>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Explains in plain language why a lead has its score and what to do next. Grounded only on the scoring factors.</description>
+    <invocationTarget>ExplainLeadScoreAction</invocationTarget>
+    <invocationTargetType>apex</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <masterLabel>Explain Lead Score</masterLabel>
+</GenAiFunction>

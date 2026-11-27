@@ -1,0 +1,86 @@
+<template>
+    <lightning-card title="Lead Scores" icon-name="standard:lead_insights">
+        <lightning-button-icon slot="actions" icon-name="utility:refresh" alternative-text="Refresh" onclick={handleRefresh}></lightning-button-icon>
+        <div class="slds-p-horizontal_medium">
+            <template lwc:if={loading}>
+                <lightning-spinner alternative-text="Loading" size="small"></lightning-spinner>
+            </template>
+            <template lwc:if={error}>
+                <div class="slds-text-color_error">{error}</div>
+            </template>
+            <template lwc:if={data}>
+                <div class="kpis">
+                    <template for:each={kpis} for:item="k">
+                        <div key={k.key} class="kpi">
+                            <div class="kpi_value">{k.value}</div>
+                            <div class="kpi_label">{k.label}</div>
+                        </div>
+                    </template>
+                </div>
+                <template lwc:if={hasLeads}>
+                    <section class="panel">
+                        <h2 class="panel_title">Grade mix</h2>
+                        <div class="stack">
+                            <template for:each={gradeBar} for:item="g">
+                                <div key={g.key} class="stack_seg" style={g.style}>{g.text}</div>
+                            </template>
+                        </div>
+                    </section>
+                    <div class="grid">
+                        <section class="panel">
+                            <h2 class="panel_title">Score distribution</h2>
+                            <div class="hist">
+                                <template for:each={histogram} for:item="b">
+                                    <div key={b.key} class="hist_col" title={b.label}>
+                                        <div class="hist_count">{b.count}</div>
+                                        <div class="hist_track"><div class="hist_bar" style={b.style}></div></div>
+                                        <div class="hist_label">{b.label}</div>
+                                    </div>
+                                </template>
+                            </div>
+                        </section>
+                        <section class="panel">
+                            <h2 class="panel_title">Average score by source</h2>
+                            <template for:each={channels} for:item="c">
+                                <div key={c.key} class="row">
+                                    <div class="row_label">{c.label}</div>
+                                    <div class="track"><div class="bar" style={c.style}></div></div>
+                                    <div class="row_meta">{c.text}</div>
+                                </div>
+                            </template>
+                        </section>
+                    </div>
+                    <section class="panel slds-m-top_medium">
+                        <h2 class="panel_title">Hottest open leads</h2>
+                        <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_striped">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Lead</th>
+                                    <th scope="col">Score</th>
+                                    <th scope="col">Source</th>
+                                    <th scope="col">Top reasons</th>
+                                    <th scope="col">Next best action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <template for:each={hotLeads} for:item="h">
+                                    <tr key={h.id}>
+                                        <td><a href="#" data-id={h.id} onclick={handleOpen}>{h.name}</a></td>
+                                        <td><span class="pill" style={h.gradeStyle}>{h.score} {h.grade}</span></td>
+                                        <td>{h.channel}</td>
+                                        <td class="wrap">{h.topReasons}</td>
+                                        <td class="wrap">{h.nextBestAction}</td>
+                                    </tr>
+                                </template>
+                            </tbody>
+                        </table>
+                    </section>
+                </template>
+                <template lwc:else>
+                    <p class="slds-p-vertical_medium">No scored leads yet.</p>
+                </template>
+            </template>
+        </div>
+        <div slot="footer" class="footer">Built by <a href="https://soonertechsolutions.com" target="_blank" rel="noopener">Sooner Tech Solutions</a></div>
+    </lightning-card>
+</template>
