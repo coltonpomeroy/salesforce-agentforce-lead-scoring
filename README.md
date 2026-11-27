@@ -6,6 +6,14 @@ Built by Sooner Tech Solutions, https://soonertechsolutions.com
 
 > All data in this repo and in the demo org is fictional sample data, labeled "Fictional Sample Data (Lead Scoring demo)". No real people, clients, or results.
 
+![Lead Scores dashboard showing fictional sample data](docs/screenshots/scoring-dashboard.png)
+
+*The Lead Scores dashboard in a Developer Edition org: grade mix, score distribution, average score by source, and the hottest open leads. The counts include the 60 fictional scoring demo leads plus scored leads from the Speed to Lead demo in the same org.*
+
+![Lead Score card on a fictional sample lead](docs/screenshots/scoring-lead.png)
+
+*The Lead Score card on Casey Scoring Sample 51 (fictional sample data): score 92, grade A, reason chips, and next best action. This capture shows a rules fallback explanation. Running the Explain Lead Score agent action on the same lead now writes a Models API explanation, so a later recapture would show "Written by: Models API".*
+
 ## Why this design
 
 Most "AI lead scoring" is a black box. Agents stop trusting a number they cannot explain. This project splits the job in two:
@@ -144,6 +152,21 @@ force-app/main/default/
   objects/Lead/          scoring and AI fields, record page override
 scripts/                 deploy.sh and sample data scripts
 ```
+
+## Screenshots
+
+All screenshots show fictional sample data from the demo org.
+
+- [Dashboard](docs/screenshots/scoring-dashboard.png): scored open leads, grade mix, histogram, average score by source, and hottest leads.
+- [Lead record](docs/screenshots/scoring-lead.png): the Lead Score card on Casey Scoring Sample 51. The explanation in this capture is labeled rules fallback.
+
+## More Sooner Tech Salesforce demos
+
+These three apps are standalone SFDX projects. They can run in the same Developer Edition org, and each has its own repo, tests, and clearly labeled fictional sample data.
+
+- [Brokerage Speed to Lead](https://github.com/coltonpomeroy/salesforce-speed-to-lead): Routes inbound real estate leads to the right agent, times first response, and escalates the ones nobody has touched.
+- [Nonprofit Volunteer and Donor Hub](https://github.com/coltonpomeroy/salesforce-nonprofit-volunteer-donor): Shift capacity and waitlists, volunteer hour rollups, gifts and recurring gifts, and donor status. No NPSP required.
+- **AI Lead Scoring with Agentforce** (this repo): Explainable rule based scores, AI explanations and first touch drafts, and Agentforce agent actions.
 
 ## About
 
